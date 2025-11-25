@@ -12,3 +12,6 @@ pip install -r requirements.txt
 # Ejecutar el cliente
 python app.py
 
+# Salir del entorno virtual
+deactivate
+
